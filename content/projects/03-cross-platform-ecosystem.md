@@ -1,5 +1,5 @@
 ---
-id: 4
+id: 3
 title: "Cross-Platform Ecosystem & API Integration"
 description: "A cross-platform mobile app built for iOS and Android from a single React Native codebase. Marked as 'Failed' after target market demand declined and partner coordination broke down — a deliberate case study in product-market fit."
 techStack:

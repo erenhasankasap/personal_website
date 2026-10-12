@@ -77,7 +77,7 @@ export default function CirclePanicPage() {
           unoccupied.
         </p>
 
-        <div className="bg-white rounded-2xl border border-surface shadow-sm p-6 md:p-10">
+        <div className="bg-white dark:bg-surface rounded-2xl border border-surface dark:border-white/10 shadow-sm p-6 md:p-10">
           <Image
             src="/circle-panic-perceptual-map.svg"
             alt="Perceptual map showing five party-game competitors clustered in the offline + static content quadrant, with Circle Panic positioned in the unoccupied offline + dynamic quadrant."
@@ -102,7 +102,7 @@ export default function CirclePanicPage() {
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-          <div className="bg-white rounded-2xl border border-surface p-6">
+          <div className="bg-white dark:bg-surface rounded-2xl border border-surface dark:border-white/10 p-6">
             <div className="text-4xl font-bold text-accent mb-2">5/5</div>
             <p className="text-sm text-secondary leading-relaxed">
               Competitors cluster in the same quadrant: offline play with
@@ -110,7 +110,7 @@ export default function CirclePanicPage() {
             </p>
           </div>
 
-          <div className="bg-white rounded-2xl border border-surface p-6">
+          <div className="bg-white dark:bg-surface rounded-2xl border border-surface dark:border-white/10 p-6">
             <div className="text-4xl font-bold text-accent mb-2">$1.19M</div>
             <p className="text-sm text-secondary leading-relaxed">
               9-month studio cost (10 FTEs, USD). Most of it is non-engineering
@@ -118,7 +118,7 @@ export default function CirclePanicPage() {
             </p>
           </div>
 
-          <div className="bg-white rounded-2xl border border-surface p-6">
+          <div className="bg-white dark:bg-surface rounded-2xl border border-surface dark:border-white/10 p-6">
             <div className="text-4xl font-bold text-accent mb-2">442×</div>
             <p className="text-sm text-secondary leading-relaxed">
               Cost ratio between the studio scenario and a two-student
@@ -232,7 +232,7 @@ export default function CirclePanicPage() {
           <a
             href="/circle-panic-market-scan.xlsx"
             download
-            className="group bg-white rounded-2xl border border-surface p-6 hover:shadow-md hover:border-accent/30 transition-all"
+            className="group bg-white dark:bg-surface rounded-2xl border border-surface dark:border-white/10 p-6 hover:shadow-md hover:border-accent/30 transition-all"
           >
             <div className="flex items-start justify-between mb-3">
               <h3 className="text-lg font-bold text-primary group-hover:text-accent transition-colors">

@@ -7,8 +7,7 @@ techStack:
   - "Tailwind CSS"
   - "TypeScript"
 status: "Completed"
-link: "https://github.com/erenhasankasap/personal_website"
-github: "https://github.com/erenhasankasap"
+github: "https://github.com/erenhasankasap/personal_website"
 generalPurpose: >
   To architect a digital presence that reflects real engineering capability — not a drag-and-drop template. The site runs on Next.js App Router with fully static generation, scores 98/100 on Lighthouse desktop, and serves 4 project case studies plus a technical blog with full LaTeX/KaTeX math rendering. The goal was to master modern routing, component architecture, and performance optimization at a production level.
 myRole: >

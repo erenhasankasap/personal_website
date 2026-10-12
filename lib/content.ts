@@ -21,7 +21,7 @@ export interface Project {
   description: string;
   techStack: string[];
   status: ProjectStatus;
-  link: string;
+  link?: string;
   github?: string;
   generalPurpose: string;
   myRole: string;

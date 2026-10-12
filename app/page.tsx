@@ -1,11 +1,11 @@
-import Monkey from "../components/Monkey";
+import HeroSection from "../components/HeroSection";
 import CVSection from "../components/CVSection";
 import RecentBlogs from "../components/RecentBlogs";
 
 export default function Home() {
   return (
     <main>
-      <Monkey />
+      <HeroSection />
       <RecentBlogs />
       <CVSection />
     </main>

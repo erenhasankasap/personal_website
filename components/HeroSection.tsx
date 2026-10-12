@@ -4,17 +4,13 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 
-export default function Monkey() {
-  const scrollToBlogs = () => {
-    document.getElementById('recent-blogs')?.scrollIntoView({ behavior: 'smooth' });
-  };
-
+export default function HeroSection() {
   const scrollToCV = () => {
     document.getElementById('cv-section')?.scrollIntoView({ behavior: 'smooth' });
   };
 
   return (
-    <section className="min-h-screen flex items-center px-6 max-w-6xl mx-auto relative py-20 md:py-0">
+    <section className="min-h-[100dvh] flex items-center px-6 max-w-6xl mx-auto relative py-20 md:py-0">
       <div className="flex flex-col-reverse md:flex-row items-center justify-between w-full gap-12 md:gap-8">
 
         <div className="flex-1 text-center md:text-left">
@@ -31,7 +27,7 @@ export default function Monkey() {
           <div className="flex flex-wrap gap-4 justify-center md:justify-start">
             <Link
               href="/projects"
-              className="px-8 py-3 bg-primary text-white font-medium rounded-lg hover:bg-opacity-90 transition-all shadow-sm"
+              className="px-8 py-3 bg-primary text-background font-medium rounded-lg hover:opacity-90 transition-all shadow-sm"
             >
               View My Projects
             </Link>
@@ -55,15 +51,6 @@ export default function Monkey() {
           />
         </div>
 
-      </div>
-
-      <div
-        className="absolute bottom-3 md:bottom-10 left-1/2 -translate-x-1/2 animate-bounce cursor-pointer"
-        onClick={scrollToBlogs}
-      >
-        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-8 h-8 text-secondary opacity-70 hover:text-accent transition-colors">
-          <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 8.25l-7.5 7.5-7.5-7.5" />
-        </svg>
       </div>
     </section>
   );
