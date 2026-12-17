@@ -1,5 +1,5 @@
 ---
-id: 2
+id: 8
 title: "Circle Panic: Party Game Market Research"
 description: "A competitive teardown of 5 direct competitors in the mobile party-game category, a 2-axis perceptual map revealing an unoccupied market quadrant, and a bottoms-up financial model comparing a $1.29M studio build against a $3,000 student bootstrap."
 techStack:

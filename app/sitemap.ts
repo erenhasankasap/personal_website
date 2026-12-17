@@ -1,16 +1,8 @@
 import type { MetadataRoute } from 'next';
-import { getAllPosts } from '../lib/content';
+import { getAllProjects } from '../lib/content';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.erenhasankasap.tech';
-  const posts = getAllPosts();
-
-  const blogEntries: MetadataRoute.Sitemap = posts.map((post) => ({
-    url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.date || new Date()),
-    changeFrequency: 'monthly' as const,
-    priority: 0.7,
-  }));
 
   return [
     {
@@ -19,18 +11,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly' as const,
       priority: 1.0,
     },
-    {
-      url: `${baseUrl}/blog`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as const,
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/projects/circle-panic`,
+    { url: `${baseUrl}/projects`, priority: 0.9 },
+    ...getAllProjects().filter(project => project.link).map(project => ({
+      url: `${baseUrl}${project.link}`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.6,
-    },
-    ...blogEntries,
+    })),
   ];
 }

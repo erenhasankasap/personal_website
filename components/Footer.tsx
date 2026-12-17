@@ -24,7 +24,7 @@ export default function Footer() {
 
           {/* LinkedIn Butonu */}
           <a 
-            href="https://linkedin.com/in/erenkasap" 
+            href="https://www.linkedin.com/in/erenkasap/"
             target="_blank" 
             rel="noopener noreferrer" 
             className="text-secondary hover:text-primary transition-colors"

@@ -7,7 +7,6 @@ import ThemeToggle from './ThemeToggle';
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/projects', label: 'Projects' },
-  { href: '/blog', label: 'Blog' },
 ];
 
 export default function Navbar() {
@@ -15,11 +14,11 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-surface">
-      <nav className="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
+      <nav className="max-w-5xl mx-auto px-3 sm:px-6 min-h-16 py-2 flex flex-wrap gap-y-1 items-center justify-between">
         {/* Brand Anchor */}
         <Link
           href="/"
-          className="group flex items-center gap-1.5 text-base md:text-lg font-bold tracking-tight text-primary hover:text-accent transition-colors"
+          className="group flex items-center gap-1.5 text-sm md:text-lg font-bold tracking-tight text-primary hover:text-accent transition-colors"
           aria-label="Eren Hasan Kasap - Home"
         >
           <span>Eren Hasan Kasap</span>
@@ -36,7 +35,7 @@ export default function Navbar() {
                   <Link
                     href={href}
                     aria-current={isActive ? 'page' : undefined}
-                    className={`px-3 md:px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
+                    className={`px-1.5 md:px-4 py-2 rounded-lg text-sm font-medium transition-colors ${
                       isActive
                         ? 'text-accent bg-accent/10 font-semibold'
                         : 'text-secondary hover:text-primary hover:bg-surface'

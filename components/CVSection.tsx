@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import { FaGraduationCap, FaBriefcase, FaFilePdf, FaExternalLinkAlt, FaCheckCircle } from 'react-icons/fa';
+import { FaGraduationCap, FaHandsHelping, FaFilePdf, FaExternalLinkAlt, FaCheckCircle } from 'react-icons/fa';
 
 interface TimelineItem {
   period: string;
@@ -12,10 +12,10 @@ interface TimelineItem {
   badges?: string[];
 }
 
-const experiences: TimelineItem[] = [
+const volunteerRoles: TimelineItem[] = [
   {
     period: 'Sep. 2024 – Present',
-    title: 'Frontend Developer',
+    title: 'Software Developer',
     organization: 'ESTIEM (European Students of Industrial Engineering and Management)',
     location: 'Remote',
     description: [
@@ -60,7 +60,6 @@ const education: TimelineItem[] = [
     location: 'Istanbul, Turkey',
     description: [
       '100% English curriculum focusing on applied mathematics, numerical optimization algorithms, data structures, and computer science fundamentals.',
-      'Active researcher in deep learning gradient optimization algorithms (TÜBİTAK 2209-A).',
     ],
     badges: ['Applied Mathematics', 'Optimization', 'Deep Learning'],
   },
@@ -71,16 +70,15 @@ const education: TimelineItem[] = [
     location: 'Izmir, Turkey',
     description: [
       '100% Scholarship, 100% English curriculum.',
-      'Core foundations in algorithms, software engineering principles, and object-oriented programming.',
     ],
-    badges: ['100% Scholarship', 'Computer Science Fundamentals'],
+    badges: ['100% Scholarship'],
   },
 ];
 
 export default function CVSection() {
-  const [activeTab, setActiveTab] = useState<'experience' | 'education'>('experience');
+  const [activeTab, setActiveTab] = useState<'volunteering' | 'education'>('volunteering');
 
-  const activeItems = activeTab === 'experience' ? experiences : education;
+  const activeItems = activeTab === 'volunteering' ? volunteerRoles : education;
 
   return (
     <section className="max-w-5xl mx-auto px-6 py-20" id="cv-section">
@@ -91,17 +89,17 @@ export default function CVSection() {
             Curriculum Vitae
           </span>
           <h2 className="text-3xl md:text-4xl font-bold text-primary mb-3">
-            Experience & Education
+            Volunteering & Education
           </h2>
           <p className="text-secondary text-base md:text-lg max-w-xl mx-auto">
-            A track record of engineering practical solutions, cross-functional leadership, and rigorous mathematical foundations.
+            I work with Python, C, SQL, TypeScript, JavaScript and MATLAB. Quantitative finance is one application of my work with data.
           </p>
 
           {/* Action Buttons: PDF Download & View CV */}
           <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
             <a
               href="/cv.pdf"
-              download
+              download="Eren_Hasan_Kasap_CV.pdf"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-background font-medium hover:opacity-90 transition-all shadow-sm text-sm"
             >
               <FaFilePdf className="w-4 h-4 text-accent" />
@@ -123,18 +121,20 @@ export default function CVSection() {
         <div className="w-full max-w-md flex p-1.5 rounded-2xl bg-surface/70 border border-surface mb-10">
           <button
             type="button"
-            onClick={() => setActiveTab('experience')}
+            aria-pressed={activeTab === 'volunteering'}
+            onClick={() => setActiveTab('volunteering')}
             className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-sm font-semibold transition-all ${
-              activeTab === 'experience'
+              activeTab === 'volunteering'
                 ? 'bg-white dark:bg-background text-primary shadow-sm'
                 : 'text-secondary hover:text-primary'
             }`}
           >
-            <FaBriefcase className="w-3.5 h-3.5" />
-            Experience & Leadership
+            <FaHandsHelping className="w-3.5 h-3.5" />
+            Volunteer Roles
           </button>
           <button
             type="button"
+            aria-pressed={activeTab === 'education'}
             onClick={() => setActiveTab('education')}
             className={`flex-1 flex items-center justify-center gap-2 py-2.5 rounded-xl text-sm font-semibold transition-all ${
               activeTab === 'education'
