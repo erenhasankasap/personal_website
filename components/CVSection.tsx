@@ -28,7 +28,7 @@ const volunteerRoles: TimelineItem[] = [
   },
   {
     period: 'May 2024 – Sep. 2024',
-    title: 'Vice President of Corporate Relations',
+    title: 'VP of Corporate Relations and Finance',
     organization: 'ESTIEM Local Group Izmir-Economy',
     location: 'Izmir, Turkey',
     description: [
